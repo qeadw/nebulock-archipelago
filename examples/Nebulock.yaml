@@ -1,0 +1,33 @@
+# Nebulock player template for Archipelago.
+# Drop this in your Archipelago "Players" folder and edit `name`.
+#
+# Values shown are the defaults. Anything you delete falls back to the default,
+# so a minimal file is just `name`, `game`, and an empty `Nebulock:` block.
+
+name: Player1
+game: Nebulock
+description: Nebulock
+
+Nebulock:
+  # Level you must clear to finish. 25 is the final level.
+  # Lower it for a much shorter game when Nebulock is one slot in a big async.
+  goal_level: 25
+
+  # Shuffle level unlocks into the item pool.
+  #   true  - levels 2-25 stay locked until their unlock item arrives (+24 items)
+  #   false - every level is open from the start; only upgrades are shuffled
+  shuffle_levels: true
+
+  # How much power logic assumes you need before a level is beatable.
+  # Counts only the ~15 "mechanic" upgrade groups (extra bullets, bounce,
+  # shields, drones, explosives, usable items), not flat stat scaling.
+  #   strict   - demands a lot of power per level
+  #   standard - the default curve
+  #   lenient  - assumes you can clear levels underpowered
+  upgrade_requirement: standard
+
+  # Percentage of leftover filler slots that become Resource Caches.
+  resource_filler_weight: 100
+
+  # Send and receive DeathLink. Dying in a level kills linked players.
+  death_link: false

@@ -1,0 +1,6 @@
+test/
+__pycache__/
+*.pyc
+plugin/lib/
+plugin/obj/
+plugin/build/*.obj
